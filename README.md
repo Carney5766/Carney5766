@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey there, I'm Carney5766 👋
 
-<!--
-**Carney5766/Carney5766** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · Currently learning Lua
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Go & PostgreSQL`
+- `Python & Django`
+- `Perl`
+- `Java & Kotlin`
+- `Swift & iOS`
+- `SQL`
+- `Bash`
+- 📍 Based in Morocco
+- 🌱 Learning Greek and Russian
+- 💬 Ask me about CSS
